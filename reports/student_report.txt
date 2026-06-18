@@ -1,0 +1,31 @@
+STUDENT PERFORMANCE REPORT
+==========================
+
+Average Marks: 62.97
+
+Correlation: 0.18
+
+Weak Students: 94
+
+GRADE DISTRIBUTION
+
+D: 516
+C: 393
+B: 295
+A: 149
+F: 94
+A+: 53
+
+
+TOP 10 STUDENTS
+
+Student_1231 : 100
+Student_480 : 100
+Student_544 : 100
+Student_340 : 100
+Student_79 : 100
+Student_1382 : 99
+Student_303 : 99
+Student_821 : 99
+Student_1369 : 98
+Student_425 : 98
